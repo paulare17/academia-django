@@ -1,0 +1,22 @@
+[
+{"model": "academia.profesor", "pk": 1, "fields": {"nombre": "Ada Lovelace", "email":
+"ada@uni.test", "dni": "PROF001"}},
+{"model": "academia.profesor", "pk": 2, "fields": {"nombre": "Alan Turing", "email":
+"alan@uni.test", "dni": "PROF002"}},
+{"model": "academia.alumno", "pk": 1, "fields": {"nombre": "Grace Hopper", "email":
+"grace@uni.test", "dni": "ALU001", "fecha_nacimiento": "1998-12-09"}},
+{"model": "academia.alumno", "pk": 2, "fields": {"nombre": "Linus Torvalds", "email":
+"linus@uni.test", "dni": "ALU002", "fecha_nacimiento": "1997-12-28"}},
+{"model": "academia.asignatura", "pk": 1, "fields": {"codigo": "MAT101", "nombre":
+"Matemáticas I", "descripcion": "Álgebra básica", "creditos": 6}},
+{"model": "academia.asignatura", "pk": 2, "fields": {"codigo": "PRG201", "nombre":
+"Programación", "descripcion": "Python y fundamentos", "creditos": 8}},
+{"model": "academia.grupo", "pk": 1, "fields": {"nombre": "A", "curso": 1, "tutores": [1]}},
+{"model": "academia.matricula", "pk": 1, "fields": {"alumno": 1, "asignatura": 2, "grupo": 1,
+"profesor": 2, "anyo_academico": "2025-2026"}},
+{"model": "academia.matricula", "pk": 2, "fields": {"alumno": 2, "asignatura": 1, "grupo": 1,
+"profesor": 1, "anyo_academico": "2025-2026"}},
+{"model": "academia.sesionclase", "pk": 1, "fields": {"asignatura": 2, "grupo": 1, "profesor":
+2, "fecha": "2025-09-15", "tema": "Introducción a Python"}},
+{"model": "academia.nota", "pk": 1, "fields": {"matricula": 1, "evaluacion": "Parcial1",
+"puntuacion": "8.50", "fecha": "2025-10-01", "observaciones": "Buen trabajo"}}]
